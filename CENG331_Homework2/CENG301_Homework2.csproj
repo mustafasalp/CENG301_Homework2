@@ -8,4 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Data A\" />
+    <Folder Include="Data B\" />
+  </ItemGroup>
+
 </Project>  
