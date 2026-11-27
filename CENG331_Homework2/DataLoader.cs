@@ -1,7 +1,7 @@
-﻿    using System.Data;
-    using System.Globalization;
+﻿using System.Data;
+using System.Globalization;
 
-    namespace CENG301_Homework2
+namespace CENG301_Homework2
     {
         public static class DataLoader
         {

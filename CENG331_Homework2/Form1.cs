@@ -1,5 +1,5 @@
-using CENG301_Homework2;
 using System.Data;
+using System.Diagnostics;
 
 namespace CENG301_Homework2
 {
@@ -62,7 +62,7 @@ namespace CENG301_Homework2
                 cmbX.SelectedIndex = 0;
                 cmbY.SelectedIndex = 1;
 
-                lblCount.Text = $"Total point count: {_table.Rows.Count}";
+                lblCount.Text = $"k: {_table.Rows.Count}";
                 lblFileName.Text = $"{ofd.SafeFileName}";
                 nudK.Minimum = 1;
                 nudK.Maximum = _table.Rows.Count;
@@ -96,15 +96,22 @@ namespace CENG301_Homework2
 
             ClusterResult res = cmbAlgorithm.SelectedIndex == 0
                 ? PrimClustering.Run(algoPts, k, metric)
-                : KruskalClustering.Run(algoPts, k, metric);
+                : KruskalClustering.Run(algoPts, k, metric);    
 
             plotClustered.SetData(pts, res.Labels, res.Edges, xn, yn);
 
             lblStats.Text = $"Nokta: {pts.Count}  |  Küme: {k}  |  Seçilen kenar: {res.Edges.Count}  |  " +
                             $"Süre: {res.ElapsedMs:F2} ms  |  {cmbAlgorithm.Text} / {cmbMetric.Text}";
+
+            tabControl1.SelectedTab = tabPage2;
         }
 
         private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void lblCount_Click(object sender, EventArgs e)
         {
 
         }
