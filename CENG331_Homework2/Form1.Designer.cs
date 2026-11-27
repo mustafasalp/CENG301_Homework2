@@ -1,4 +1,7 @@
-﻿namespace CENG331_Homework2
+﻿using CENG301_Homework2;
+using System.Data;
+
+namespace CENG301_Homework2
 {
     partial class Form1
     {
@@ -28,12 +31,313 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            btnLoad = new Button();
+            cmbX = new ComboBox();
+            cmbY = new ComboBox();
+            lblCount = new Label();
+            lblFileName = new Label();
+            btnRun = new Button();
+            tabControl1 = new TabControl();
+            tabPage1 = new TabPage();
+            dgvData = new ReaLTaiizor.Controls.PoisonDataGridView();
+            tabPage2 = new TabPage();
+            tableLayoutPanel1 = new TableLayoutPanel();
+            plotClustered = new PlotPanel();
+            plotOriginal = new PlotPanel();
+            cmbAlgorithm = new ComboBox();
+            cmbMetric = new ComboBox();
+            nudK = new NumericUpDown();
+            chkScale = new CheckBox();
+            chkShowEdges = new CheckBox();
+            lblStats = new Label();
+            tabControl1.SuspendLayout();
+            tabPage1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvData).BeginInit();
+            tabPage2.SuspendLayout();
+            tableLayoutPanel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)nudK).BeginInit();
+            SuspendLayout();
+            // 
+            // btnLoad
+            // 
+            btnLoad.Location = new Point(12, 12);
+            btnLoad.Name = "btnLoad";
+            btnLoad.Size = new Size(144, 54);
+            btnLoad.TabIndex = 5;
+            btnLoad.Text = "Upload File";
+            // 
+            // cmbX
+            // 
+            cmbX.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbX.FormattingEnabled = true;
+            cmbX.Location = new Point(38, 202);
+            cmbX.Name = "cmbX";
+            cmbX.Size = new Size(151, 28);
+            cmbX.TabIndex = 2;
+            // 
+            // cmbY
+            // 
+            cmbY.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbY.FormattingEnabled = true;
+            cmbY.Location = new Point(38, 274);
+            cmbY.Name = "cmbY";
+            cmbY.Size = new Size(151, 28);
+            cmbY.TabIndex = 3;
+            cmbY.SelectedIndexChanged += comboBox2_SelectedIndexChanged;
+            // 
+            // lblCount
+            // 
+            lblCount.AutoSize = true;
+            lblCount.Font = new Font("Segoe UI", 13F);
+            lblCount.Location = new Point(379, 478);
+            lblCount.Name = "lblCount";
+            lblCount.Size = new Size(71, 30);
+            lblCount.TabIndex = 4;
+            lblCount.Text = "Count";
+            // 
+            // lblFileName
+            // 
+            lblFileName.AutoSize = true;
+            lblFileName.Font = new Font("Segoe UI", 13F);
+            lblFileName.Location = new Point(861, 478);
+            lblFileName.Name = "lblFileName";
+            lblFileName.Size = new Size(110, 30);
+            lblFileName.TabIndex = 6;
+            lblFileName.Text = "File Name";
+            // 
+            // btnRun
+            // 
+            btnRun.Location = new Point(12, 100);
+            btnRun.Name = "btnRun";
+            btnRun.Size = new Size(144, 52);
+            btnRun.TabIndex = 8;
+            btnRun.Text = "Run";
+            btnRun.UseVisualStyleBackColor = true;
+            // 
+            // tabControl1
+            // 
+            tabControl1.Controls.Add(tabPage1);
+            tabControl1.Controls.Add(tabPage2);
+            tabControl1.Location = new Point(375, 12);
+            tabControl1.Name = "tabControl1";
+            tabControl1.SelectedIndex = 0;
+            tabControl1.Size = new Size(682, 422);
+            tabControl1.TabIndex = 11;
+            // 
+            // tabPage1
+            // 
+            tabPage1.Controls.Add(dgvData);
+            tabPage1.Location = new Point(4, 29);
+            tabPage1.Name = "tabPage1";
+            tabPage1.Padding = new Padding(3);
+            tabPage1.Size = new Size(674, 389);
+            tabPage1.TabIndex = 0;
+            tabPage1.Text = "Veri Tablosu";
+            tabPage1.UseVisualStyleBackColor = true;
+            // 
+            // dgvData
+            // 
+            dgvData.AllowUserToResizeRows = false;
+            dgvData.BackgroundColor = Color.FromArgb(255, 255, 255);
+            dgvData.BorderStyle = BorderStyle.None;
+            dgvData.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dgvData.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvData.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dgvData.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(136, 136, 136);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvData.DefaultCellStyle = dataGridViewCellStyle2;
+            dgvData.Dock = DockStyle.Fill;
+            dgvData.EnableHeadersVisualStyles = false;
+            dgvData.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dgvData.GridColor = Color.FromArgb(255, 255, 255);
+            dgvData.Location = new Point(3, 3);
+            dgvData.Name = "dgvData";
+            dgvData.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgvData.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dgvData.RowHeadersWidth = 51;
+            dgvData.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dgvData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvData.Size = new Size(668, 383);
+            dgvData.TabIndex = 8;
+            // 
+            // tabPage2
+            // 
+            tabPage2.Controls.Add(tableLayoutPanel1);
+            tabPage2.Location = new Point(4, 29);
+            tabPage2.Name = "tabPage2";
+            tabPage2.Padding = new Padding(3);
+            tabPage2.Size = new Size(674, 389);
+            tabPage2.TabIndex = 1;
+            tabPage2.Text = "Görselleştirme";
+            tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // tableLayoutPanel1
+            // 
+            tableLayoutPanel1.ColumnCount = 2;
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+            tableLayoutPanel1.Controls.Add(plotClustered, 1, 0);
+            tableLayoutPanel1.Controls.Add(plotOriginal, 0, 0);
+            tableLayoutPanel1.Dock = DockStyle.Fill;
+            tableLayoutPanel1.Location = new Point(3, 3);
+            tableLayoutPanel1.Name = "tableLayoutPanel1";
+            tableLayoutPanel1.RowCount = 1;
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+            tableLayoutPanel1.Size = new Size(668, 383);
+            tableLayoutPanel1.TabIndex = 11;
+            tableLayoutPanel1.Paint += tableLayoutPanel1_Paint;
+            // 
+            // plotClustered
+            // 
+            plotClustered.BackColor = Color.White;
+            plotClustered.Dock = DockStyle.Fill;
+            plotClustered.Location = new Point(337, 3);
+            plotClustered.Name = "plotClustered";
+            plotClustered.Size = new Size(328, 377);
+            plotClustered.TabIndex = 13;
+            plotClustered.Title = "Clustered";
+            // 
+            // plotOriginal
+            // 
+            plotOriginal.BackColor = Color.White;
+            plotOriginal.Dock = DockStyle.Fill;
+            plotOriginal.Location = new Point(3, 3);
+            plotOriginal.Name = "plotOriginal";
+            plotOriginal.Size = new Size(328, 377);
+            plotOriginal.TabIndex = 10;
+            plotOriginal.Title = "Original";
+            // 
+            // cmbAlgorithm
+            // 
+            cmbAlgorithm.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbAlgorithm.FormattingEnabled = true;
+            cmbAlgorithm.Location = new Point(38, 360);
+            cmbAlgorithm.Name = "cmbAlgorithm";
+            cmbAlgorithm.Size = new Size(151, 28);
+            cmbAlgorithm.TabIndex = 12;
+            cmbAlgorithm.Tag = "Algorithm";
+            // 
+            // cmbMetric
+            // 
+            cmbMetric.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbMetric.FormattingEnabled = true;
+            cmbMetric.Location = new Point(38, 436);
+            cmbMetric.Name = "cmbMetric";
+            cmbMetric.Size = new Size(151, 28);
+            cmbMetric.TabIndex = 13;
+            cmbMetric.Tag = "Metric";
+            // 
+            // nudK
+            // 
+            nudK.Location = new Point(219, 361);
+            nudK.Name = "nudK";
+            nudK.Size = new Size(150, 27);
+            nudK.TabIndex = 14;
+            // 
+            // chkScale
+            // 
+            chkScale.AutoSize = true;
+            chkScale.Location = new Point(240, 186);
+            chkScale.Name = "chkScale";
+            chkScale.Size = new Size(80, 24);
+            chkScale.TabIndex = 15;
+            chkScale.Text = "Ölçekle";
+            chkScale.UseVisualStyleBackColor = true;
+            // 
+            // chkShowEdges
+            // 
+            chkShowEdges.AutoSize = true;
+            chkShowEdges.Location = new Point(240, 229);
+            chkShowEdges.Name = "chkShowEdges";
+            chkShowEdges.Size = new Size(136, 24);
+            chkShowEdges.TabIndex = 16;
+            chkShowEdges.Text = "Kenarları göster";
+            chkShowEdges.UseVisualStyleBackColor = true;
+            // 
+            // lblStats
+            // 
+            lblStats.AutoSize = true;
+            lblStats.Font = new Font("Segoe UI", 13F);
+            lblStats.Location = new Point(617, 478);
+            lblStats.Name = "lblStats";
+            lblStats.Size = new Size(70, 30);
+            lblStats.TabIndex = 17;
+            lblStats.Text = "Status";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1069, 550);
+            Controls.Add(lblStats);
+            Controls.Add(chkShowEdges);
+            Controls.Add(chkScale);
+            Controls.Add(nudK);
+            Controls.Add(cmbMetric);
+            Controls.Add(cmbAlgorithm);
+            Controls.Add(tabControl1);
+            Controls.Add(btnRun);
+            Controls.Add(lblFileName);
+            Controls.Add(lblCount);
+            Controls.Add(cmbY);
+            Controls.Add(cmbX);
+            Controls.Add(btnLoad);
+            Name = "Form1";
             Text = "Form1";
+            tabControl1.ResumeLayout(false);
+            tabPage1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvData).EndInit();
+            tabPage2.ResumeLayout(false);
+            tableLayoutPanel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)nudK).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Button btnLoad;
+        private ComboBox cmbX;
+        private ComboBox cmbY;
+        private Label lblCount;
+        private Label lblFileName;
+        private Button btnRun;
+        private TabControl tabControl1;
+        private TabPage tabPage1;
+        private TabPage tabPage2;
+        private ReaLTaiizor.Controls.PoisonDataGridView dgvData;
+        private TableLayoutPanel tableLayoutPanel1;
+        private PlotPanel plotOriginal;
+        private PlotPanel plotClustered;
+        private ComboBox cmbAlgorithm;
+        private ComboBox cmbMetric;
+        private NumericUpDown nudK;
+        private CheckBox chkScale;
+        private CheckBox chkShowEdges;
+        private Label lblStats;
     }
 }

@@ -1,4 +1,4 @@
-namespace CENG331_Homework2
+namespace CENG301_Homework2
 {
     internal static class Program
     {
