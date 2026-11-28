@@ -122,10 +122,10 @@ namespace CENG301_Homework2
             // 
             tabControl1.Controls.Add(tabPage1);
             tabControl1.Controls.Add(tabPage2);
-            tabControl1.Location = new Point(309, 12);
+            tabControl1.Location = new Point(225, 12);
             tabControl1.Name = "tabControl1";
             tabControl1.SelectedIndex = 0;
-            tabControl1.Size = new Size(720, 534);
+            tabControl1.Size = new Size(804, 534);
             tabControl1.TabIndex = 11;
             // 
             // tabPage1
@@ -134,7 +134,7 @@ namespace CENG301_Homework2
             tabPage1.Location = new Point(4, 29);
             tabPage1.Name = "tabPage1";
             tabPage1.Padding = new Padding(3);
-            tabPage1.Size = new Size(712, 501);
+            tabPage1.Size = new Size(796, 501);
             tabPage1.TabIndex = 0;
             tabPage1.Text = "Veri Tablosu";
             tabPage1.UseVisualStyleBackColor = true;
@@ -181,7 +181,7 @@ namespace CENG301_Homework2
             dgvData.RowHeadersWidth = 51;
             dgvData.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dgvData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dgvData.Size = new Size(706, 495);
+            dgvData.Size = new Size(790, 495);
             dgvData.TabIndex = 8;
             // 
             // tabPage2
@@ -293,7 +293,7 @@ namespace CENG301_Homework2
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1051, 660);
+            ClientSize = new Size(1051, 640);
             Controls.Add(lblStats);
             Controls.Add(chkShowEdges);
             Controls.Add(chkScale);
