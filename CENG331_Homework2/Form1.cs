@@ -42,6 +42,7 @@ namespace CENG301_Homework2
 
             try
             {
+                // Tabloyu doldur.
                 _table = DataLoader.Load(ofd.FileName);
                 dgvData.DataSource = _table;
 
@@ -56,16 +57,18 @@ namespace CENG301_Homework2
                     return;
                 }
 
-                cmbX.Items.Clear(); cmbY.Items.Clear();
+                cmbX.Items.Clear(); cmbY.Items.Clear(); // Boşalt.
                 cmbX.Items.AddRange(numeric);
                 cmbY.Items.AddRange(numeric);
                 cmbX.SelectedIndex = 0;
                 cmbY.SelectedIndex = 1;
 
-                lblCount.Text = $"k: {_table.Rows.Count}";
+
+                // nudK oluşmasını istediğin cluster sayısı, minimum 1 maximum nokta sayısı kadar olur.
+                lblCount.Text = $"n: {_table.Rows.Count}";
                 lblFileName.Text = $"{ofd.SafeFileName}";
                 nudK.Minimum = 1;
-                nudK.Maximum = _table.Rows.Count;
+                nudK.Maximum = _table.Rows.Count; // txt'ler için ilk 2, csv'ler için raporda verilen değerler alınıyor.
                 nudK.Value = Math.Min(3, _table.Rows.Count);
                 RefreshOriginal();
             }
@@ -96,7 +99,7 @@ namespace CENG301_Homework2
 
             ClusterResult res = cmbAlgorithm.SelectedIndex == 0
                 ? PrimClustering.Run(algoPts, k, metric)
-                : KruskalClustering.Run(algoPts, k, metric);    
+                : KruskalClustering.Run(algoPts, k, metric);
 
             plotClustered.SetData(pts, res.Labels, res.Edges, xn, yn);
 
@@ -107,11 +110,6 @@ namespace CENG301_Homework2
         }
 
         private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void lblCount_Click(object sender, EventArgs e)
         {
 
         }
