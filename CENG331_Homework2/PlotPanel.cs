@@ -9,10 +9,10 @@ namespace CENG301_Homework2
         private int[]? _labels;
         private List<Edge>? _edges;
         private bool _showEdges = true;
+        private string _xLabel = "", _yLabel = "";
 
         [DefaultValue("")]
         public string Title { get; set; } = "";
-        private string _xLabel = "", _yLabel = "";
 
         [Browsable(false), DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowEdges
@@ -23,7 +23,7 @@ namespace CENG301_Homework2
 
         public PlotPanel()
         {
-            DoubleBuffered = true;   // titremeyi önler
+            DoubleBuffered = true;
             ResizeRedraw = true;
             BackColor = Color.White;
         }
@@ -39,11 +39,25 @@ namespace CENG301_Homework2
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
-            var g = e.Graphics;
+            Render(e.Graphics, Width, Height);
+        }
+
+        // Ekrana değil bellekteki resme çizer (PNG kaydetmek için)
+        public Bitmap RenderToBitmap(int width = 900, int height = 700)
+        {
+            var bmp = new Bitmap(width, height);
+            using var g = Graphics.FromImage(bmp);
+            g.Clear(Color.White);
+            Render(g, width, height);
+            return bmp;
+        }
+
+        private void Render(Graphics g, int width, int height)
+        {
             g.SmoothingMode = SmoothingMode.AntiAlias;
 
             const int left = 50, right = 15, top = 30, bottom = 50;
-            var plot = new Rectangle(left, top, Width - left - right, Height - top - bottom);
+            var plot = new Rectangle(left, top, width - left - right, height - top - bottom);
             if (plot.Width < 50 || plot.Height < 50) return;
 
             using var titleFont = new Font("Segoe UI", 10f, FontStyle.Bold);
@@ -54,18 +68,15 @@ namespace CENG301_Homework2
             g.DrawRectangle(borderPen, plot);
             if (_points.Count == 0) return;
 
-            // 1) Veri aralığı + %5 boşluk
             double minX = _points.Min(p => p.X), maxX = _points.Max(p => p.X);
             double minY = _points.Min(p => p.Y), maxY = _points.Max(p => p.Y);
             double padX = (maxX - minX) * 0.05; if (padX == 0) padX = 1;
             double padY = (maxY - minY) * 0.05; if (padY == 0) padY = 1;
             minX -= padX; maxX += padX; minY -= padY; maxY += padY;
 
-            // 2) Veri koordinatı -> ekran koordinatı
             float ToX(double x) => (float)(plot.Left + (x - minX) / (maxX - minX) * plot.Width);
             float ToY(double y) => (float)(plot.Bottom - (y - minY) / (maxY - minY) * plot.Height);
 
-            // 3) Izgara ve eksen değerleri
             using var gridPen = new Pen(Color.FromArgb(230, 230, 230));
             for (int i = 0; i <= 4; i++)
             {
@@ -85,7 +96,6 @@ namespace CENG301_Homework2
 
             g.SetClip(plot);
 
-            // 4) Kenarlar (açılıp kapanabilir)
             if (_showEdges && _edges != null)
             {
                 using var edgePen = new Pen(Color.FromArgb(130, 80, 80, 80), 1f);
@@ -95,7 +105,6 @@ namespace CENG301_Homework2
                         ToX(_points[ed.V].X), ToY(_points[ed.V].Y));
             }
 
-            // 5) Noktalar: etiket yoksa tek renk, varsa küme rengi
             int clusterCount = _labels == null ? 1 : _labels.Max() + 1;
             var brushes = new SolidBrush[clusterCount];
             for (int c = 0; c < clusterCount; c++)
@@ -112,7 +121,6 @@ namespace CENG301_Homework2
             g.ResetClip();
         }
 
-        // Altın açı ile birbirinden ayırt edilebilir renkler üretir (HSV -> RGB)
         private static Color ColorFromIndex(int i)
         {
             double h = (i * 137.508) % 360, s = 0.75, v = 0.85;

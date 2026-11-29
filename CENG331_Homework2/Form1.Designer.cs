@@ -31,9 +31,9 @@ namespace CENG301_Homework2
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             btnLoad = new Button();
             cmbX = new ComboBox();
             cmbY = new ComboBox();
@@ -53,6 +53,8 @@ namespace CENG301_Homework2
             chkScale = new CheckBox();
             chkShowEdges = new CheckBox();
             lblStats = new Label();
+            btnSavePng = new Button();
+            btnBenchmark = new Button();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvData).BeginInit();
@@ -73,7 +75,7 @@ namespace CENG301_Homework2
             // 
             cmbX.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbX.FormattingEnabled = true;
-            cmbX.Location = new Point(12, 223);
+            cmbX.Location = new Point(12, 160);
             cmbX.Name = "cmbX";
             cmbX.Size = new Size(168, 28);
             cmbX.TabIndex = 2;
@@ -82,7 +84,7 @@ namespace CENG301_Homework2
             // 
             cmbY.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbY.FormattingEnabled = true;
-            cmbY.Location = new Point(12, 270);
+            cmbY.Location = new Point(12, 207);
             cmbY.Name = "cmbY";
             cmbY.Size = new Size(168, 28);
             cmbY.TabIndex = 3;
@@ -92,7 +94,7 @@ namespace CENG301_Homework2
             // 
             lblCount.AutoSize = true;
             lblCount.Font = new Font("Segoe UI", 10F);
-            lblCount.Location = new Point(12, 171);
+            lblCount.Location = new Point(12, 108);
             lblCount.Name = "lblCount";
             lblCount.Size = new Size(57, 23);
             lblCount.TabIndex = 4;
@@ -102,7 +104,7 @@ namespace CENG301_Homework2
             // 
             lblFileName.AutoSize = true;
             lblFileName.Font = new Font("Segoe UI", 10F);
-            lblFileName.Location = new Point(12, 108);
+            lblFileName.Location = new Point(27, 672);
             lblFileName.Name = "lblFileName";
             lblFileName.Size = new Size(81, 23);
             lblFileName.TabIndex = 6;
@@ -110,7 +112,7 @@ namespace CENG301_Homework2
             // 
             // btnRun
             // 
-            btnRun.Location = new Point(12, 556);
+            btnRun.Location = new Point(12, 496);
             btnRun.Name = "btnRun";
             btnRun.Size = new Size(168, 71);
             btnRun.TabIndex = 8;
@@ -145,23 +147,23 @@ namespace CENG301_Homework2
             dgvData.BorderStyle = BorderStyle.None;
             dgvData.CellBorderStyle = DataGridViewCellBorderStyle.None;
             dgvData.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle10.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle10.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle10.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle10.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle10.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.True;
-            dgvData.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvData.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvData.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle11.BackColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle11.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle11.ForeColor = Color.FromArgb(136, 136, 136);
-            dataGridViewCellStyle11.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle11.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle11.WrapMode = DataGridViewTriState.False;
-            dgvData.DefaultCellStyle = dataGridViewCellStyle11;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(136, 136, 136);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dgvData.DefaultCellStyle = dataGridViewCellStyle2;
             dgvData.Dock = DockStyle.Fill;
             dgvData.EnableHeadersVisualStyles = false;
             dgvData.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
@@ -169,14 +171,14 @@ namespace CENG301_Homework2
             dgvData.Location = new Point(3, 3);
             dgvData.Name = "dgvData";
             dgvData.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle12.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle12.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle12.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle12.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.True;
-            dgvData.RowHeadersDefaultCellStyle = dataGridViewCellStyle12;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dgvData.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
             dgvData.RowHeadersWidth = 51;
             dgvData.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dgvData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
@@ -189,7 +191,7 @@ namespace CENG301_Homework2
             tabPage2.Location = new Point(4, 29);
             tabPage2.Name = "tabPage2";
             tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(817, 512);
+            tabPage2.Size = new Size(827, 512);
             tabPage2.TabIndex = 1;
             tabPage2.Text = "Görselleştirme";
             tabPage2.UseVisualStyleBackColor = true;
@@ -207,7 +209,7 @@ namespace CENG301_Homework2
             tableLayoutPanel1.RowCount = 1;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.Size = new Size(811, 506);
+            tableLayoutPanel1.Size = new Size(821, 506);
             tableLayoutPanel1.TabIndex = 11;
             tableLayoutPanel1.Paint += tableLayoutPanel1_Paint;
             // 
@@ -215,9 +217,9 @@ namespace CENG301_Homework2
             // 
             plotClustered.BackColor = Color.White;
             plotClustered.Dock = DockStyle.Fill;
-            plotClustered.Location = new Point(408, 3);
+            plotClustered.Location = new Point(413, 3);
             plotClustered.Name = "plotClustered";
-            plotClustered.Size = new Size(400, 500);
+            plotClustered.Size = new Size(405, 500);
             plotClustered.TabIndex = 13;
             plotClustered.Title = "Clustered";
             // 
@@ -227,7 +229,7 @@ namespace CENG301_Homework2
             plotOriginal.Dock = DockStyle.Fill;
             plotOriginal.Location = new Point(3, 3);
             plotOriginal.Name = "plotOriginal";
-            plotOriginal.Size = new Size(399, 500);
+            plotOriginal.Size = new Size(404, 500);
             plotOriginal.TabIndex = 10;
             plotOriginal.Title = "Original";
             // 
@@ -235,7 +237,7 @@ namespace CENG301_Homework2
             // 
             cmbAlgorithm.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbAlgorithm.FormattingEnabled = true;
-            cmbAlgorithm.Location = new Point(12, 319);
+            cmbAlgorithm.Location = new Point(12, 256);
             cmbAlgorithm.Name = "cmbAlgorithm";
             cmbAlgorithm.Size = new Size(168, 28);
             cmbAlgorithm.TabIndex = 12;
@@ -245,7 +247,7 @@ namespace CENG301_Homework2
             // 
             cmbMetric.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbMetric.FormattingEnabled = true;
-            cmbMetric.Location = new Point(12, 363);
+            cmbMetric.Location = new Point(12, 300);
             cmbMetric.Name = "cmbMetric";
             cmbMetric.Size = new Size(168, 28);
             cmbMetric.TabIndex = 13;
@@ -253,7 +255,7 @@ namespace CENG301_Homework2
             // 
             // nudK
             // 
-            nudK.Location = new Point(12, 506);
+            nudK.Location = new Point(12, 443);
             nudK.Name = "nudK";
             nudK.Size = new Size(120, 27);
             nudK.TabIndex = 18;
@@ -261,7 +263,7 @@ namespace CENG301_Homework2
             // chkScale
             // 
             chkScale.AutoSize = true;
-            chkScale.Location = new Point(12, 421);
+            chkScale.Location = new Point(12, 358);
             chkScale.Name = "chkScale";
             chkScale.Size = new Size(80, 24);
             chkScale.TabIndex = 15;
@@ -271,7 +273,7 @@ namespace CENG301_Homework2
             // chkShowEdges
             // 
             chkShowEdges.AutoSize = true;
-            chkShowEdges.Location = new Point(12, 458);
+            chkShowEdges.Location = new Point(12, 395);
             chkShowEdges.Name = "chkShowEdges";
             chkShowEdges.Size = new Size(136, 24);
             chkShowEdges.TabIndex = 16;
@@ -282,17 +284,39 @@ namespace CENG301_Homework2
             // 
             lblStats.AutoSize = true;
             lblStats.Font = new Font("Segoe UI", 13F);
-            lblStats.Location = new Point(204, 573);
+            lblStats.Location = new Point(211, 581);
             lblStats.Name = "lblStats";
             lblStats.Size = new Size(70, 30);
             lblStats.TabIndex = 17;
             lblStats.Text = "Status";
             // 
+            // btnSavePng
+            // 
+            btnSavePng.Location = new Point(679, 649);
+            btnSavePng.Name = "btnSavePng";
+            btnSavePng.Size = new Size(168, 71);
+            btnSavePng.TabIndex = 20;
+            btnSavePng.Text = "Grafikleri PNG Kaydet";
+            btnSavePng.UseVisualStyleBackColor = true;
+            btnSavePng.Click += btnSavePng_Click;
+            // 
+            // btnBenchmark
+            // 
+            btnBenchmark.Location = new Point(864, 649);
+            btnBenchmark.Name = "btnBenchmark";
+            btnBenchmark.Size = new Size(168, 71);
+            btnBenchmark.TabIndex = 21;
+            btnBenchmark.Text = "Deneyleri Çalıştır";
+            btnBenchmark.UseVisualStyleBackColor = true;
+            btnBenchmark.Click += btnBenchmark_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1051, 637);
+            ClientSize = new Size(1051, 732);
+            Controls.Add(btnBenchmark);
+            Controls.Add(btnSavePng);
             Controls.Add(lblStats);
             Controls.Add(chkShowEdges);
             Controls.Add(chkScale);
@@ -308,7 +332,7 @@ namespace CENG301_Homework2
             Controls.Add(btnLoad);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             Name = "Form1";
-            Text = "Form1";
+            Text = "Greedy Clustering Studio";
             tabControl1.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dgvData).EndInit();
@@ -340,5 +364,7 @@ namespace CENG301_Homework2
         private CheckBox chkScale;
         private CheckBox chkShowEdges;
         private Label lblStats;
+        private Button btnSavePng;
+        private Button btnBenchmark;
     }
 }
