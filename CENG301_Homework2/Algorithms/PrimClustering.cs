@@ -2,19 +2,6 @@
 
 namespace CENG301_Homework2
 {
-    public readonly record struct Edge(int U, int V, double Weight);
-
-    public class ClusterResult
-    {
-        public int K;
-        public int[] Labels = Array.Empty<int>();       // Labels[i] = i. noktanın küme numarası
-        public int[] ClusterSizes = Array.Empty<int>(); // her kümedeki nokta sayısı
-        public List<Edge> Edges = new();                // seçilen kenarlar (n - k adet)
-        public double ElapsedMs;                        // sadece algoritma süresi
-
-        public double TotalWeight => Edges.Sum(e => e.Weight); // Karşılaştırma için toplam kenar ağırlığı
-    }
-
     public static class PrimClustering
     {
         public static ClusterResult Run(List<Point2D> pts, int k, DistanceMetric metric)

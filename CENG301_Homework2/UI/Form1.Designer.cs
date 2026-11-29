@@ -211,7 +211,6 @@ namespace CENG301_Homework2
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
             tableLayoutPanel1.Size = new Size(821, 506);
             tableLayoutPanel1.TabIndex = 11;
-            tableLayoutPanel1.Paint += tableLayoutPanel1_Paint;
             // 
             // plotClustered
             // 
@@ -283,7 +282,7 @@ namespace CENG301_Homework2
             // lblStats
             // 
             lblStats.AutoSize = true;
-            lblStats.Font = new Font("Segoe UI", 13F);
+            lblStats.Font = new Font("Segoe UI", 10F);
             lblStats.Location = new Point(211, 581);
             lblStats.Name = "lblStats";
             lblStats.Size = new Size(70, 30);

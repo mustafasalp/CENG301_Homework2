@@ -1,0 +1,81 @@
+﻿Veri Kümesi;Grup;Nokta Sayısı;X Özelliği;Y Özelliği;Algoritma;Metrik;Ölçekleme;k;Küme Büyüklükleri;Toplam Kenar Ağırlığı;Süre (ms);Ayrılan Bellek (KB)
+Aggregation;A;788;X;Y;Prim;Euclidean;Hayır;2;743|45;498,225037;10,66;122
+Aggregation;A;788;X;Y;Kruskal;Euclidean;Hayır;2;743|45;498,225037;61,35;7290
+Aggregation;A;788;X;Y;Prim;Euclidean;Hayır;3;511|232|45;493,570738;9,58;122
+Aggregation;A;788;X;Y;Kruskal;Euclidean;Hayır;3;511|232|45;493,570738;35,13;7290
+Aggregation;A;788;X;Y;Prim;Euclidean;Hayır;5;307|232|170|45|34;487,345371;9,15;122
+Aggregation;A;788;X;Y;Kruskal;Euclidean;Hayır;5;307|232|170|45|34;487,345371;35,60;7290
+Aggregation;A;788;X;Y;Prim;Euclidean;Hayır;7;307|232|167|45|34|2|1;484,754334;10,27;122
+Aggregation;A;788;X;Y;Kruskal;Euclidean;Hayır;7;307|232|167|45|34|2|1;484,754334;49,89;7290
+asymmetric;A;1000;X;Y;Prim;Euclidean;Hayır;2;611|389;15206,792593;20,27;154
+asymmetric;A;1000;X;Y;Kruskal;Euclidean;Hayır;2;611|389;15206,792593;89,65;11735
+asymmetric;A;1000;X;Y;Prim;Euclidean;Hayır;3;611|198|191;15084,309941;20,68;154
+asymmetric;A;1000;X;Y;Kruskal;Euclidean;Hayır;3;611|198|191;15084,309941;68,77;11735
+asymmetric;A;1000;X;Y;Prim;Euclidean;Hayır;5;610|197|191|1|1;14892,897395;18,48;154
+asymmetric;A;1000;X;Y;Kruskal;Euclidean;Hayır;5;610|197|191|1|1;14892,897395;63,72;11735
+asymmetric;A;1000;X;Y;Prim;Euclidean;Hayır;7;608|197|191|1|1|1|1;14741,258606;20,04;154
+asymmetric;A;1000;X;Y;Kruskal;Euclidean;Hayır;7;608|197|191|1|1|1|1;14741,258606;65,14;11735
+flame;A;240;X;Y;Prim;Euclidean;Hayır;2;238|2;146,222468;1,21;38
+flame;A;240;X;Y;Kruskal;Euclidean;Hayır;2;238|2;146,222468;3,03;679
+flame;A;240;X;Y;Prim;Euclidean;Hayır;3;238|1|1;144,968475;1,03;38
+flame;A;240;X;Y;Kruskal;Euclidean;Hayır;3;238|1|1;144,968475;3,05;679
+flame;A;240;X;Y;Prim;Euclidean;Hayır;5;235|2|1|1|1;143,131358;1,01;37
+flame;A;240;X;Y;Kruskal;Euclidean;Hayır;5;235|2|1|1|1;143,131358;5,09;679
+flame;A;240;X;Y;Prim;Euclidean;Hayır;7;233|2|1|1|1|1|1;141,301065;1,07;37
+flame;A;240;X;Y;Kruskal;Euclidean;Hayır;7;233|2|1|1|1|1|1;141,301065;3,32;679
+overlap;A;1000;X;Y;Prim;Euclidean;Hayır;2;999|1;14800,283741;18,93;154
+overlap;A;1000;X;Y;Kruskal;Euclidean;Hayır;2;999|1;14800,283741;67,27;11735
+overlap;A;1000;X;Y;Prim;Euclidean;Hayır;3;998|1|1;14713,048427;19,24;154
+overlap;A;1000;X;Y;Kruskal;Euclidean;Hayır;3;998|1|1;14713,048427;69,75;11735
+overlap;A;1000;X;Y;Prim;Euclidean;Hayır;5;996|1|1|1|1;14562,688236;20,58;154
+overlap;A;1000;X;Y;Kruskal;Euclidean;Hayır;5;996|1|1|1|1;14562,688236;66,68;11735
+overlap;A;1000;X;Y;Prim;Euclidean;Hayır;7;993|2|1|1|1|1|1;14442,433535;19,80;154
+overlap;A;1000;X;Y;Kruskal;Euclidean;Hayır;7;993|2|1|1|1|1|1;14442,433535;67,01;11735
+skewed;A;1000;X;Y;Prim;Euclidean;Hayır;2;836|164;11953,854714;18,87;154
+skewed;A;1000;X;Y;Kruskal;Euclidean;Hayır;2;836|164;11953,854714;74,27;11735
+skewed;A;1000;X;Y;Prim;Euclidean;Hayır;3;835|164|1;11862,066915;28,59;154
+skewed;A;1000;X;Y;Kruskal;Euclidean;Hayır;3;835|164|1;11862,066915;68,54;11735
+skewed;A;1000;X;Y;Prim;Euclidean;Hayır;5;499|180|164|156|1;11682,212311;19,28;154
+skewed;A;1000;X;Y;Kruskal;Euclidean;Hayır;5;499|180|164|156|1;11682,212311;64,17;11735
+skewed;A;1000;X;Y;Prim;Euclidean;Hayır;7;497|180|163|156|2|1|1;11524,161591;18,79;154
+skewed;A;1000;X;Y;Kruskal;Euclidean;Hayır;7;497|180|163|156|2|1|1;11524,161591;64,60;11735
+spiral;A;312;X;Y;Prim;Euclidean;Hayır;2;211|101;184,802846;1,57;49
+spiral;A;312;X;Y;Kruskal;Euclidean;Hayır;2;211|101;184,802846;5,59;1146
+spiral;A;312;X;Y;Prim;Euclidean;Hayır;3;106|105|101;181,135081;2,06;49
+spiral;A;312;X;Y;Kruskal;Euclidean;Hayır;3;106|105|101;181,135081;7,13;1146
+spiral;A;312;X;Y;Prim;Euclidean;Hayır;5;106|104|99|2|1;178,968803;1,57;48
+spiral;A;312;X;Y;Kruskal;Euclidean;Hayır;5;106|104|99|2|1;178,968803;5,99;1146
+spiral;A;312;X;Y;Prim;Euclidean;Hayır;7;104|97|96|10|2|2|1;176,873582;2,83;48
+spiral;A;312;X;Y;Kruskal;Euclidean;Hayır;7;104|97|96|10|2|2|1;176,873582;5,15;1146
+data_banknote_authentication;B;1372;Variance;Skewness;Prim;Euclidean;Evet;2;1371|1;14,837937;32,92;212
+data_banknote_authentication;B;1372;Variance;Skewness;Kruskal;Euclidean;Evet;2;1371|1;14,837937;125,14;22081
+data_banknote_authentication;B;1372;Variance;Skewness;Prim;Euclidean;Evet;3;1370|1|1;14,777433;36,86;212
+data_banknote_authentication;B;1372;Variance;Skewness;Kruskal;Euclidean;Evet;3;1370|1|1;14,777433;137,51;22081
+data_banknote_authentication;B;1372;Variance;Skewness;Prim;Euclidean;Evet;5;1339|30|1|1|1;14,663909;42,85;211
+data_banknote_authentication;B;1372;Variance;Skewness;Kruskal;Euclidean;Evet;5;1339|30|1|1|1;14,663909;127,24;22081
+data_banknote_authentication;B;1372;Variance;Skewness;Prim;Euclidean;Evet;7;1335|30|3|1|1|1|1;14,559368;32,72;211
+data_banknote_authentication;B;1372;Variance;Skewness;Kruskal;Euclidean;Evet;7;1335|30|3|1|1|1|1;14,559368;121,36;22081
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Prim;Euclidean;Evet;2;499|1;4,623455;5,41;77
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Kruskal;Euclidean;Evet;2;499|1;4,623455;16,70;2938
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Prim;Euclidean;Evet;3;498|1|1;4,119561;5,08;77
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Kruskal;Euclidean;Evet;3;498|1|1;4,119561;19,23;2938
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Prim;Euclidean;Evet;5;492|5|1|1|1;3,863760;7,67;77
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Kruskal;Euclidean;Evet;5;492|5|1|1|1;3,863760;17,49;2938
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Prim;Euclidean;Evet;7;488|5|3|1|1|1|1;3,610171;4,99;77
+dataset_Facebook;B;500;Lifetime Post Total Reach;Lifetime Engaged Users;Kruskal;Euclidean;Evet;7;488|5|3|1|1|1|1;3,610171;15,71;2938
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Prim;Euclidean;Evet;2;199|1;6,869107;0,73;31
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Kruskal;Euclidean;Evet;2;199|1;6,869107;2,47;472
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Prim;Euclidean;Evet;3;196|3|1;6,733882;1,10;31
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Kruskal;Euclidean;Evet;3;196|3|1;6,733882;2,00;472
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Prim;Euclidean;Evet;5;159|36|3|1|1;6,467013;0,75;31
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Kruskal;Euclidean;Evet;5;159|36|3|1|1;6,467013;3,26;473
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Prim;Euclidean;Evet;7;157|36|2|2|1|1|1;6,215218;0,79;31
+Mall_Customers;B;200;Annual Income (k$);Spending Score (1-100);Kruskal;Euclidean;Evet;7;157|36|2|2|1|1|1;6,215218;3,22;473
+Wholesale customers data;B;440;Milk;Grocery;Prim;Euclidean;Evet;2;439|1;4,792858;5,45;68
+Wholesale customers data;B;440;Milk;Grocery;Kruskal;Euclidean;Evet;2;439|1;4,792858;16,72;2276
+Wholesale customers data;B;440;Milk;Grocery;Prim;Euclidean;Evet;3;438|1|1;4,428789;3,74;68
+Wholesale customers data;B;440;Milk;Grocery;Kruskal;Euclidean;Evet;3;438|1|1;4,428789;15,34;2276
+Wholesale customers data;B;440;Milk;Grocery;Prim;Euclidean;Evet;5;435|2|1|1|1;3,856746;5,28;68
+Wholesale customers data;B;440;Milk;Grocery;Kruskal;Euclidean;Evet;5;435|2|1|1|1;3,856746;12,89;2276
+Wholesale customers data;B;440;Milk;Grocery;Prim;Euclidean;Evet;7;434|1|1|1|1|1|1;3,519187;3,87;68
+Wholesale customers data;B;440;Milk;Grocery;Kruskal;Euclidean;Evet;7;434|1|1|1|1|1|1;3,519187;12,12;2276

@@ -1,0 +1,61 @@
+﻿Veri Kümesi;Metrik;Ölçekleme;k;Küme Büyüklükleri
+Aggregation;Euclidean;Hayır;3;511|232|45
+Aggregation;Euclidean;Evet;3;511|232|45
+Aggregation;Manhattan;Hayır;3;511|232|45
+Aggregation;Manhattan;Evet;3;573|170|45
+Aggregation;Chebyshev;Hayır;3;511|232|45
+Aggregation;Chebyshev;Evet;3;511|232|45
+asymmetric;Euclidean;Hayır;3;611|198|191
+asymmetric;Euclidean;Evet;3;611|198|191
+asymmetric;Manhattan;Hayır;3;611|198|191
+asymmetric;Manhattan;Evet;3;611|198|191
+asymmetric;Chebyshev;Hayır;3;611|198|191
+asymmetric;Chebyshev;Evet;3;611|198|191
+flame;Euclidean;Hayır;3;238|1|1
+flame;Euclidean;Evet;3;238|1|1
+flame;Manhattan;Hayır;3;238|1|1
+flame;Manhattan;Evet;3;238|1|1
+flame;Chebyshev;Hayır;3;238|1|1
+flame;Chebyshev;Evet;3;238|1|1
+overlap;Euclidean;Hayır;3;998|1|1
+overlap;Euclidean;Evet;3;998|1|1
+overlap;Manhattan;Hayır;3;998|1|1
+overlap;Manhattan;Evet;3;998|1|1
+overlap;Chebyshev;Hayır;3;998|1|1
+overlap;Chebyshev;Evet;3;998|1|1
+skewed;Euclidean;Hayır;3;835|164|1
+skewed;Euclidean;Evet;3;835|164|1
+skewed;Manhattan;Hayır;3;679|164|157
+skewed;Manhattan;Evet;3;679|164|157
+skewed;Chebyshev;Hayır;3;835|164|1
+skewed;Chebyshev;Evet;3;679|164|157
+spiral;Euclidean;Hayır;3;106|105|101
+spiral;Euclidean;Evet;3;106|105|101
+spiral;Manhattan;Hayır;3;106|105|101
+spiral;Manhattan;Evet;3;106|105|101
+spiral;Chebyshev;Hayır;3;106|105|101
+spiral;Chebyshev;Evet;3;106|105|101
+data_banknote_authentication;Euclidean;Hayır;3;1339|30|3
+data_banknote_authentication;Euclidean;Evet;3;1370|1|1
+data_banknote_authentication;Manhattan;Hayır;3;1339|30|3
+data_banknote_authentication;Manhattan;Evet;3;1368|3|1
+data_banknote_authentication;Chebyshev;Hayır;3;1339|30|3
+data_banknote_authentication;Chebyshev;Evet;3;1370|1|1
+dataset_Facebook;Euclidean;Hayır;3;497|2|1
+dataset_Facebook;Euclidean;Evet;3;498|1|1
+dataset_Facebook;Manhattan;Hayır;3;489|10|1
+dataset_Facebook;Manhattan;Evet;3;498|1|1
+dataset_Facebook;Chebyshev;Hayır;3;497|2|1
+dataset_Facebook;Chebyshev;Evet;3;498|1|1
+Mall_Customers;Euclidean;Hayır;3;198|1|1
+Mall_Customers;Euclidean;Evet;3;196|3|1
+Mall_Customers;Manhattan;Hayır;3;197|2|1
+Mall_Customers;Manhattan;Evet;3;197|2|1
+Mall_Customers;Chebyshev;Hayır;3;161|37|2
+Mall_Customers;Chebyshev;Evet;3;195|3|2
+Wholesale customers data;Euclidean;Hayır;3;438|1|1
+Wholesale customers data;Euclidean;Evet;3;438|1|1
+Wholesale customers data;Manhattan;Hayır;3;438|1|1
+Wholesale customers data;Manhattan;Evet;3;438|1|1
+Wholesale customers data;Chebyshev;Hayır;3;438|1|1
+Wholesale customers data;Chebyshev;Evet;3;438|1|1

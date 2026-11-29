@@ -1,4 +1,4 @@
-using System.Data;
+﻿using System.Data;
 using System.Diagnostics;
 using System.Drawing.Imaging;
 
@@ -13,6 +13,11 @@ namespace CENG301_Homework2
         {
             InitializeComponent();
             BuildClusterTab();
+            AddCaption(cmbX, "X özelliği");
+            AddCaption(cmbY, "Y özelliği");
+            AddCaption(cmbAlgorithm, "Algoritma");
+            AddCaption(cmbMetric, "Mesafe metriği");
+            AddCaption(nudK, "k (küme sayısı)");
             btnLoad.Click += btnLoad_Click;
             btnRun.Click += btnRun_Click;
 
@@ -26,21 +31,37 @@ namespace CENG301_Homework2
             cmbX.SelectedIndexChanged += (s, e) => RefreshOriginal();
         }
 
-        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
-
         private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
             RefreshOriginal();     // cmbY değişince
+        }
+
+        private void AddCaption(Control target, string text)
+        {
+            var caption = new Label
+            {
+                Text = text,
+                AutoSize = true,
+                Font = new Font("Segoe UI", 8.25F),
+                ForeColor = SystemColors.GrayText,
+                Location = new Point(target.Left, target.Top - 16)
+            };
+            Controls.Add(caption);
+            caption.BringToFront();
+        }
+
+        private static string DefaultDatasetFolder()
+        {
+            string dir = Path.Combine(AppContext.BaseDirectory, "Datasets");
+            return Directory.Exists(dir) ? dir : AppContext.BaseDirectory;
         }
 
         private void btnLoad_Click(object sender, EventArgs e)
         {
             using var ofd = new OpenFileDialog
             {
-                Filter = "Veri dosyaları|*.csv;*.txt|Tüm dosyalar|*.*"
+                Filter = "Veri dosyaları|*.csv;*.txt|Tüm dosyalar|*.*",
+                InitialDirectory = DefaultDatasetFolder()
             };
             if (ofd.ShowDialog() != DialogResult.OK) return;
 
@@ -50,10 +71,7 @@ namespace CENG301_Homework2
                 _table = DataLoader.Load(ofd.FileName);
                 dgvData.DataSource = _table;
 
-                var numeric = _table.Columns.Cast<DataColumn>()
-                                    .Where(c => c.DataType == typeof(double))
-                                    .Select(c => c.ColumnName)
-                                    .ToArray();
+                var numeric = DataLoader.GetFeatureColumns(_table).ToArray();
 
                 if (numeric.Length < 2)
                 {
@@ -125,11 +143,6 @@ namespace CENG301_Homework2
         }
 
 
-        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
         private void BuildClusterTab()
         {
             var page = new TabPage("Küme Sonuçları");
@@ -178,17 +191,24 @@ namespace CENG301_Homework2
 
         private void btnBenchmark_Click(object sender, EventArgs e)
         {
-            using var dlg = new FolderBrowserDialog
+            using var dsDlg = new FolderBrowserDialog
             {
-                Description = "Veri setlerini içeren ana klasörü seçin (içinde Data A ve Data B olan klasör)"
+                Description = "1/2: Veri kümelerinin bulunduğu klasörü seçin (Datasets)",
+                SelectedPath = DefaultDatasetFolder()
             };
-            if (dlg.ShowDialog() != DialogResult.OK) return;
+            if (dsDlg.ShowDialog() != DialogResult.OK) return;
+
+            using var outDlg = new FolderBrowserDialog
+            {
+                Description = "2/2: Sonuçların yazılacağı klasörü seçin (içine Results klasörü açılır)"
+            };
+            if (outDlg.ShowDialog() != DialogResult.OK) return;
 
             btnBenchmark.Enabled = false;
             Cursor = Cursors.WaitCursor;
             try
             {
-                string outDir = ExperimentRunner.RunAll(dlg.SelectedPath, msg =>
+                string outDir = ExperimentRunner.RunAll(dsDlg.SelectedPath, outDlg.SelectedPath, msg =>
                 {
                     lblStats.Text = msg;
                     Application.DoEvents();     // arayüz donmuş görünmesin

@@ -12,9 +12,9 @@ namespace CENG301_Homework2
         private static readonly int[] KValues = { 2, 3, 5, 7 };
         private static readonly int[] SizeSteps = { 100, 250, 500, 1000 };
 
-        public static string RunAll(string rootFolder, Action<string> log)
+        public static string RunAll(string datasetFolder, string outputFolder, Action<string> log)
         {
-            string outDir = Path.Combine(rootFolder, "Results");
+            string outDir = Path.Combine(outputFolder, "Results");
             string imgDir = Path.Combine(outDir, "images");
             Directory.CreateDirectory(imgDir);
 
@@ -27,7 +27,7 @@ namespace CENG301_Homework2
 
             var plot = new PlotPanel();
 
-            foreach (var file in FindDatasetFiles(rootFolder))
+            foreach (var file in FindDatasetFiles(datasetFolder))
             {
                 string name = Path.GetFileNameWithoutExtension(file);
                 string safe = Safe(name);
@@ -36,9 +36,7 @@ namespace CENG301_Homework2
                 try { table = DataLoader.Load(file); }
                 catch { log($"Atlandı (okunamadı): {name}"); continue; }
 
-                var numeric = table.Columns.Cast<DataColumn>()
-                                   .Where(c => c.DataType == typeof(double))
-                                   .Select(c => c.ColumnName).ToList();
+                var numeric = DataLoader.GetFeatureColumns(table);
                 if (numeric.Count < 2) { log($"Atlandı (sayısal sütun yok): {name}"); continue; }
 
                 // B grubu (gerçek veri): ölçekle. A grubu: iki eksen aynı birimde, ölçekleme yok.
