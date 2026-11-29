@@ -119,5 +119,5 @@ Her ölçüm bir ısınma turu (JIT) ve 5 tekrarın ortalamasıdır. Ölçekleme
 ## Kaynaklar
 
 - Veri kümeleri (A grubu): University of Eastern Finland, Clustering Datasets, https://cs.joensuu.fi/sipu/datasets/
-- Banknote Authentication: Lohweg, V. (2012). UCI Machine Learning Repository, https://doi.org/10.24432/C55P57
+- Banknote Authentication: Lohweg, V. (2012). UCI Machine Learning Repository, https://archive.ics.uci.edu/datasets
 - Cormen, Leiserson, Rivest, Stein. *Introduction to Algorithms*: MST (Prim, Kruskal), Union-Find
