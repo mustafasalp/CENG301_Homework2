@@ -63,7 +63,9 @@ CENG301_Homework2/
 ├─ Docs/
 │  ├─ ceng301_odev2.pdf          Ödev metni
 │  └─ Rapor.pdf                  Teknik rapor
-├─ Results/                      "Deneyleri Çalıştır" çıktıları (CSV tabloları, PNG grafikler)
+├─ Results/                      "Deneyleri Çalıştır" çıktıları
+│  ├─ results_k_sweep.csv, results_scalability.csv, results_metric_scaling.csv
+│  └─ images/                    10 veri kümesi için orijinal ve k = 2, 3, 5, 7 kümeli grafikler
 └─ CENG301_Homework2/            Proje
    ├─ Algorithms/
    │  ├─ PrimClustering.cs       Prim: O(n²) zaman, O(n) bellek, sonra k−1 en ağır kenarı sil
@@ -108,6 +110,14 @@ Süre ölçümü yalnızca algoritmayı kapsar: Prim için MST, kesme ve etiketl
 - `images/`: her veri kümesi için orijinal ve her k için kümeli (kenarlı) grafik
 
 Her ölçüm bir ısınma turu (JIT) ve 5 tekrarın ortalamasıdır. Ölçekleme kararı: A grubunda iki eksen aynı birimde olduğu için ölçeksiz, B grubunda özelliklerin aralıkları çok farklı olduğu için min-max ölçekli çalıştırılır.
+
+## Sonuçlar (özet)
+
+Ayrıntılar `Docs/Rapor.pdf` içindedir, ham tablolar `Results/` klasöründedir.
+
+- Prim ve Kruskal, 40 (veri kümesi, k) çiftinin tamamında aynı küme büyüklüklerini ve aynı toplam kenar ağırlığını verir.
+- Kruskal, Prim'den 1,8 ile 5,8 kat arasında (ortanca 3,4 kat) daha yavaştır. n 100'den 1000'e çıkınca Prim'in süresi yaklaşık 90 kat (O(n²)), Kruskal'ın yaklaşık 142 kat (O(n² log n)) artar. n = 1000'de ayrılan bellek Prim'de yaklaşık 154 KB, Kruskal'da yaklaşık 11,7 MB'dır (O(n) ve O(n²)).
+- Başarılı örnek: Spiral, k = 3 → 106, 105, 101 noktalık üç sarmal. Başarısız örnekler: Flame (k = 3 → 238, 1, 1), Overlap ve gerçek veri kümeleri (bir dev küme ve çok küçük kümeler). Sebep, single-linkage'ın aykırı noktalara ve nokta köprülerine (chaining) duyarlı olmasıdır.
 
 ## Notlar
 
